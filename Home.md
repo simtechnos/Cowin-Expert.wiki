@@ -1,6 +1,6 @@
 Welcome to the Cowin-Expert Android wiki!
 
-Select the desired release on the releases page
+Select the desired release on the [release page](https://github.com/simtechnos/Cowin-Expert/releases/tag/1)
 In the assets section, check if CRX file is available.
 If the CRX file is available, download the .crx file else download the .zip file.
 Open kiwi browser on a smartphone
